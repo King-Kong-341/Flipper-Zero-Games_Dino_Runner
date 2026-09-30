@@ -1,0 +1,13 @@
+App(
+    appid="dino_runner",
+    name="Dino Runner",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="dino_runner_app",
+    requires=["gui", "storage", "notification"],
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_icon="icon.png",
+    fap_version="1.0",
+    fap_description="The Chrome 'No internet' dinosaur game, 1:1: original rules, physics, randomness and art. Jump, duck, survive the night.",
+    fap_author="King-Kong-341",
+)
